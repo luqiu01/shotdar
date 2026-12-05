@@ -38,7 +38,7 @@ CREDITS.md             photo credits
 cd site && python3 -m http.server 8000   # then open http://localhost:8000
 ```
 
-Deployed on Netlify by uploading the `site` folder. QR codes, share cards and `sitemap.xml` use `https://shotdar.netlify.app` as the base address.
+Deployed on Netlify by uploading the `site` folder. QR codes, share cards and `sitemap.xml` use `https://shotdar.luciamakes.com` as the base address.
 
 ## License
 
