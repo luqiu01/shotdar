@@ -1,0 +1,85 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>关于一帧假日 · About Shotdar</title><meta name="description" content="一帧假日 Shotdar：美国 13 个城市 555 个拍照机位，告诉你几点去、站哪拍、穿什么。About Shotdar, a bilingual photo-spot guide to 13 US cities.">
+<meta name="theme-color" content="#FF4D6D"><link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap">
+<style>*{box-sizing:border-box}:root{--bg:#FBF8F5;--card:#fff;--ink:#18181A;--muted:#77767B;--line:#ECE7E2;--rose:#FF4D6D;--serif:"Instrument Serif",Georgia,serif;--sans:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#0F0F11;--card:#18181B;--ink:#F2F2F3;--muted:#9A9AA0;--line:#2A2A2E;--rose:#FF6B85}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.75}
+a{color:inherit}img{max-width:100%;display:block}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:10px}
+.brand{display:inline-flex;align-items:center;gap:7px;text-decoration:none;font-weight:900;font-size:18px;white-space:nowrap}
+.brand .logo{width:26px;height:26px}.brand i{font-family:var(--serif);font-weight:400;color:var(--muted);font-size:18px}
+.nav{display:flex;gap:8px;align-items:center;font-size:13px}
+.nav a{border:1px solid var(--line);border-radius:999px;padding:4px 11px;text-decoration:none;background:var(--card);white-space:nowrap}
+.nav a.p{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:700}
+h1{font-size:clamp(28px,7vw,42px);line-height:1.15;margin:28px 0 10px;font-weight:900;letter-spacing:-.01em}
+.lead{font-size:17px;color:var(--muted);margin:0 0 18px}
+.upd{display:inline-block;font-size:12.5px;font-weight:700;background:#FFE4E9;color:#B4233F;border-radius:999px;padding:2px 10px;margin-bottom:6px}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:12px;border-radius:18px;padding:16px 18px;margin:18px 0 26px;color:#18181A;background:radial-gradient(120% 140% at 0% 0%,#FFE1E8,#FFF1E3 45%,#E8E3FF);text-decoration:none}
+.cta b{font-size:17px}.cta span{background:#18181A;color:#fff;border-radius:999px;padding:8px 14px;font-size:14px;font-weight:800;white-space:nowrap}
+nav.toc{border:1px solid var(--line);background:var(--card);border-radius:16px;padding:12px 18px;margin:0 0 30px;font-size:14.5px}
+nav.toc h2{font-size:15px;margin:6px 0}nav.toc ol{margin:0 0 8px;padding-left:22px}nav.toc a{text-decoration:none}
+section h2{font-size:24px;margin:40px 0 6px;font-weight:900}
+article{margin:0 0 38px}
+article h3{font-size:21px;line-height:1.35;margin:0 0 4px}
+.meta{color:var(--muted);font-size:13.5px;margin:0 0 10px}
+figure{margin:0 0 12px}figure img{border-radius:16px;width:100%;aspect-ratio:4/3;object-fit:cover;background:#eee}
+figcaption{font-size:11.5px;color:var(--muted);margin-top:4px}
+ul.how{list-style:none;padding:0;margin:10px 0}ul.how li{margin:0 0 6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.chips span{font-size:12.5px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 10px}
+.sw{display:inline-block;width:13px;height:13px;border-radius:50%;vertical-align:-1px;margin-right:3px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;font-size:14px}
+.links a{border-radius:999px;padding:6px 14px;text-decoration:none;border:1px solid var(--line);background:var(--card)}
+.links a.p{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:700}
+.near{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.near a{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:13.5px;line-height:1.35}
+.near img{aspect-ratio:1;object-fit:cover;width:100%}.near span{display:block;padding:8px 10px}
+footer{color:var(--muted);font-size:12.5px;padding:30px 0 40px;border-top:1px solid var(--line);margin-top:30px}
+ [hidden]{display:none!important} h2{font-size:21px;margin:30px 0 6px} ol.rules li{margin-bottom:6px}</style></head><body>
+<header class="top"><div class="wrap"><a class="brand" href="/" id="home"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lgG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFB86B"/><stop offset=".5" stop-color="#FF4D6D"/><stop offset="1" stop-color="#A66BFF"/></linearGradient></defs><circle cx="16" cy="16" r="15" fill="url(#lgG)"/><circle cx="16" cy="16" r="10" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.6"/><circle cx="16" cy="16" r="5" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="1.6"/><path d="M16 16 L16 1 A15 15 0 0 1 29 8.5 Z" fill="#fff" fill-opacity=".38"/><circle cx="22.5" cy="9.5" r="2.3" fill="#fff"/></svg><span id="bz">一帧假日</span><i>Shotdar</i></a><nav class="nav"><a href="#" id="lang">EN</a><a class="p" href="/" id="open">选城市</a></nav></div></header>
+<main class="wrap">
+<div data-l="zh">
+<h1>关于一帧假日</h1>
+<p class="lead">一帧假日是一份给"用手机拍照的人"的美国城市拍照指南：每个机位都写清楚几点去光线最好、站在哪里拍、穿什么颜色出片、别穿什么。</p>
+<h2>我们做什么</h2>
+<p>现在收录了 13 个城市和地区的 555 个机位，包括 67 处季节限定（花期、红叶、农场、节日灯光）和 92 处电影取景地。先花 1 分钟测一测你的"出片人格"，每座城市都会按你的风格、设备和出门习惯重新排序。</p>
+<h2>机位怎么选、怎么写</h2>
+<p>机位由编辑整理自公开报道、各地点官网和本地指南。我们不追求数量，而是把每一个都写到"到了就能拍"：光线时段按当天的日出日落和镜头方向计算，穿搭颜色按背景挑撞色或同色系，小贴士写的是预约、门票、人流和安全。中文和英文是分别写的，不是机器直译。</p>
+<h2>照片从哪来</h2>
+<p>地点照片来自 Wikimedia Commons，都是 CC 授权，作者和授权写在每张图上。如果找不到确定是这个地方的照片，我们宁可显示名称卡片，也不会用别处的图代替。</p>
+<h2>天气和晚霞</h2>
+<p>城市页的 7 天天气来自 Open-Meteo。晚霞概率是按日落时的中高云和低云估算的，只是参考。</p>
+<h2>文明打卡公约</h2>
+<ol class="rules"><li>私人住宅只在人行道上拍，不进院子、不坐别人家台阶。</li><li>不踩花田、不折花、不离开步道。</li><li>居民区和宗教场所保持安静，拍完就走。</li><li>不挡路、不长时间占用热门位置，轮流拍。</li><li>悬崖、海边、铁轨等危险地方，安全永远比照片重要。</li></ol>
+<h2>资料更新</h2>
+<p>最近一次核实：2026 年 10 月。营业时间、花期和活动日期每年都会变，出发前请再确认一次。</p>
+</div>
+<div data-l="en" hidden>
+<h1>About Shotdar</h1>
+<p class="lead">Shotdar is a photo-spot guide to US cities for people who shoot on their phones. Every spot tells you when the light is best, exactly where to stand, which colors to wear — and which to skip.</p>
+<h2>What we do</h2>
+<p>555 spots across 13 cities and regions, including 67 seasonal spots (blooms, fall color, farms, holiday lights) and 92 film locations. Take the 1-minute photo type quiz and every city re-ranks itself around your style, gear and habits.</p>
+<h2>How spots are picked</h2>
+<p>Our editors compile spots from public reporting, official sites and local guides. We care less about volume and more about making each spot ready to shoot: light windows come from each day’s sunrise and sunset plus the camera direction, outfit colors are matched to the backdrop, and tips cover bookings, tickets, crowds and safety. The English and Chinese versions are written separately, not machine-translated.</p>
+<h2>Where the photos come from</h2>
+<p>Spot photos come from Wikimedia Commons under Creative Commons licenses, credited on every image. If we can’t find a photo that is definitely the right place, we show a name card rather than a stand-in.</p>
+<h2>Weather and sunset odds</h2>
+<p>The 7-day weather on each city page comes from Open-Meteo. Sunset glow odds are estimated from mid/high and low cloud cover at sunset — treat them as a hint, not a promise.</p>
+<h2>Shoot kindly</h2>
+<ol class="rules"><li>Private homes: shoot from the sidewalk only — no yards, no stoops.</li><li>Stay on the trail. Don’t walk into flower fields or pick anything.</li><li>Keep it quiet in neighborhoods and places of worship, and move on once you have the shot.</li><li>Don’t block paths or camp on a popular spot — take turns.</li><li>Cliffs, surf and rail tracks: no photo is worth the risk.</li></ol>
+<h2>Freshness</h2>
+<p>Last checked: Oct 2026. Hours, bloom times and event dates change every year — please double-check before you go.</p>
+</div>
+<footer>© 一帧假日 Shotdar · <a href="/">全部城市 / All cities</a></footer>
+</main>
+<script>
+const LANG=(()=>{try{const q=new URLSearchParams(location.search).get('lang');if(q==='en'||q==='zh'){localStorage.setItem('lp-lang',q);return q;}const v=localStorage.getItem('lp-lang');if(v==='en'||v==='zh')return v;}catch(_){}return /^zh/i.test(navigator.language||'')?'zh':'en';})();
+const EN=LANG==='en';document.documentElement.lang=EN?'en':'zh-CN';
+document.querySelectorAll('[data-l]').forEach(x=>x.hidden=x.dataset.l!==LANG);
+document.getElementById('bz').textContent=EN?'':'一帧假日';document.getElementById('lang').textContent=EN?'中文':'EN';
+document.getElementById('open').textContent=EN?'Pick a city':'选城市';
+if(EN){document.title='About Shotdar';document.getElementById('home').href='/?lang=en';document.getElementById('open').href='/?lang=en';}
+document.getElementById('lang').onclick=ev=>{ev.preventDefault();try{localStorage.setItem('lp-lang',EN?'zh':'en')}catch(_){}location.href=location.pathname;};
+</script></body></html>
